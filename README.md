@@ -1,6 +1,8 @@
 # 孩子学 AI 要先学编程吗？用九张卡看懂推荐算法
 
-[Andy](https://github.com/AIPMAndy) · [星觉教育 AwakeEDU](https://game.a6no1.cn/kids/)　·　家庭 AI 小研究 02　·　[四页打印版](family.pdf)
+[Andy](https://github.com/AIPMAndy) · [星觉教育官网 · AwakeEDU](https://kid.a6no1.cn/)　·　家庭 AI 小研究 02　·　[四页打印版](family.pdf)
+
+[在星觉教育在线阅读本篇](https://kid.a6no1.cn/guides/ai-without-code-for-kids/) · [全部 7 篇家长教程](https://kid.a6no1.cn/guides/)
 
 想先弄懂推荐是怎么来的，**不用等到会写程序**。今晚把九张纸放到桌上，全家就能做一台看得见每一步的推荐器。等孩子开始嫌手排太慢，再把同一条规则交给电脑。
 
